@@ -1,0 +1,2 @@
+Req_ID,Description,Priority,Related_TC_IDs,Coverage_Status,Related_BUG_IDs,Comments
+US-123,Login pengguna,High,"TC-001;TC-002",Covered,BUG-123,

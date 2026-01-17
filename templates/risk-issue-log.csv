@@ -1,0 +1,2 @@
+ID,Type,Description,Likelihood,Impact,Risk_Rating,Owner,Mitigation_Plan,Status,Target_Date,Detected_Date,Notes
+RSK-01,Risk,Data produksi tidak stabil,Medium,High,High,QA,Mocking data dan cache,Open,2026-02-15,2026-01-12,

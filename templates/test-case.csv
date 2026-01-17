@@ -1,0 +1,2 @@
+TC_ID,US_Req_ID,Title,Module,Type,Priority,Precondition,Steps,Data,Expected_Result,Postcondition,Component,Tags,Status,Owner,Evidence_Path
+TC-001,US-123,Login dengan kredensial valid,Auth,Functional,High,App terpasang dan halaman login tampil,"1. Buka aplikasi | 2. Isi email dan password valid | 3. Klik Login","email=user@example.com;password=P@ssw0rd",Pengguna dialihkan ke beranda,Token sesi terbentuk,Frontend/Auth,smoke;positive,Not Run,,evidence/TC-001_step-3.png

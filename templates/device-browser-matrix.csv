@@ -1,0 +1,23 @@
+Platform,Device,OS,OS_Version,Browser,Browser_Version,Viewport,Orientation,Priority
+Web Desktop,PC,Windows,11,Chrome,Latest,1920x1080,Landscape,High
+Web Desktop,Mac,macOS,Latest,Safari,Latest,1728x1117,Landscape,Medium
+Web Mobile,Pixel 6,Android,13,Chrome,Latest,412x915,Portrait,High
+Web Mobile,iPhone 14,iOS,17,Safari,Latest,390x844,Portrait,High
+Mobile App,Galaxy A52,Android,13,-,-,-,Portrait,High
+Mobile App,iPhone 12,iOS,16,-,-,-,Portrait,High
+API,-,-,-,-,-,-,-,High
+Web Desktop,PC,Windows,11,Edge,Latest,1920x1080,Landscape,High
+Web Desktop,PC,Windows,10,Chrome,Previous,1366x768,Landscape,Medium
+Web Desktop,Mac,macOS,Sonoma,Safari,Latest,1512x982,Landscape,High
+Web Desktop,Mac,macOS,Sonoma,Chrome,Latest,1512x982,Landscape,Medium
+Web Desktop,Laptop,Ubuntu,22.04,Firefox,Latest,1366x768,Landscape,Medium
+Web Mobile,iPhone SE (2022),iOS,17,Safari,Latest,375x667,Portrait,Medium
+Web Mobile,iPad 9th Gen,iPadOS,16,Safari,Latest,810x1080,Landscape,Medium
+Web Mobile,Pixel 4a,Android,12,Chrome,Latest,393x851,Portrait,Medium
+Web Mobile,Galaxy S22,Android,13,Chrome,Latest,360x780,Portrait,High
+Web Mobile,Pixel 6,Android,14,Chrome,Latest,412x915,Landscape,Medium
+Mobile App,Redmi 9A,Android,11,-,-,-,Portrait,Medium
+Mobile App,Pixel 6,Android,14,-,-,-,Portrait,High
+Mobile App,Galaxy S22,Android,13,-,-,-,Portrait,High
+Mobile App,iPhone 14,iOS,17,-,-,-,Portrait,High
+Mobile App,iPad 9th Gen,iPadOS,16,-,-,-,Landscape,Medium

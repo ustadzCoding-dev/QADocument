@@ -1,0 +1,2 @@
+DATA_ID,Name,Purpose,Fields,Sample_Values,Source,Masking,Refresh_Frequency,Owner,Notes
+DT-01,UserAuth,Uji autentikasi,"email;password","user@example.com;P@ssw0rd",Synthetic,Yes,Weekly,QA,
